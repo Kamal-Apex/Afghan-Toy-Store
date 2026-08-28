@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8" />
+    <title>E-Commerce Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Afghan Toy</h1>
+      <p>Your one-stop shop for everything</p>
+    </header>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search for products..." name="search-input"/>
+    </div>
+
+    <section class="products">
+      <div class="product-card">
+        <img src="./asset/images/products/horse.jpg" alt="Product" />
+        <h3>Horse</h3>
+        <p>Toy</p>
+        <div class="price">$20</div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="./asset/images/products/marvel.jpg" alt="Product" />
+        <h3>Marvel</h3>
+        <p>Toy</p>
+        <div class="price">$120</div>
+        <button>Add to Cart</button>
+      </div>
+    </section>
+
+    <section class="cart-section">
+      <h2>Shopping Cart</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Total</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-body">
+          <tr>
+            <td>Sample Product</td>
+            <td>Category</td>
+            <td>$20</td>
+            <td>2</td>
+            <td>$40</td>
+            <td><button>Delete</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="insert-section">
+      <h2>Add New Product</h2>
+      <form>
+        <input type="text" placeholder="Product Name" name="name" required />
+        <input type="text" placeholder="Category" name="category" required />
+        <input type="number" placeholder="Price" name="price" required />
+        <input type="number" placeholder="Quantity" name="quantity" required />
+        <input type="url" placeholder="Image URL" name="image"/>
+        <textarea rows="3" placeholder="Description" name="description"></textarea>
+        <button type="submit" id="add-product">Add Product</button>
+      </form>
+    </section>
+    <footer>
+      <p>&copy; design by Kamal Apex 2023 Afghan Toy. All rights reserved.</p>
+    </footer>
+  </body>
+  <script src="cartItems.js"></script>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</html>
