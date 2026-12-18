@@ -1,4 +1,4 @@
-# 🧸 Afghan-Toy  
+# 🧸 Afghan-Toy-Store
 ### An Online Toy Store Website  
 
 A fully responsive e-commerce website built with **HTML**, **CSS**, and **JavaScript**.  
@@ -43,13 +43,11 @@ Afghan-Toy/
 ---
 
 ## ▶️ How to Run  
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/Kamal-Apex/Afghan-Toy.git
-```
-
-2. Open index.html in your browser.
-3. Start exploring products and adding them to your cart.
+1. Clone the repository:
+   
+  git clone https://github.com/Kamal-Apex/Afghan-Toy.git
+3. Open index.html in your browser.
+4. Start exploring products and adding them to your cart.
 
 ---
 
