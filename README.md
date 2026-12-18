@@ -46,6 +46,7 @@ Afghan-Toy/
 1. Clone the repository:
    
   git clone https://github.com/Kamal-Apex/Afghan-Toy.git
+  
 3. Open index.html in your browser.
 4. Start exploring products and adding them to your cart.
 
@@ -61,9 +62,7 @@ Afghan-Toy/
 ---
 
 👨‍💻 Developer
-
 Kamal Kamal
-
 · GitHub: Kamal-Apex
 · Passionate about clean design and interactive web experiences.
 
